@@ -25,7 +25,7 @@ Three classification models were trained and evaluated on the cleaned dataset:
 ## Repository Structure
 ```text
 ├── README.md                              # Project overview and model benchmark
-├── churn_predictionn.ipynb                # Model training, evaluation, and comparison notebook
+├── churn_prediction.ipynb                # Model training, evaluation, and comparison notebook
 ├── app.py                                 # Streamlit web application
 ├── requirements.txt                       # Python dependencies
 ├── WA_Fn-UseC_-Telco-Customer-Churn.csv   # Dataset (sourced from Kaggle)
